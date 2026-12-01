@@ -4,6 +4,15 @@
 
 # Extreme TinyGPT: Uso de Pequenos Modelos de Linguagem em Sistemas Embarcados como Assistente Técnico Industrial
 
+## Papers
+
+- [Unquantized Generative Inference on Microcontrollers: A Deployment Characterization Study for Vehicle Manual Question Answering](https://ieeexplore.ieee.org/abstract/document/11797855)
+
+- [Embedded Language Models for Question and Answer in Industrial Equipment Assistance](https://www.researchgate.net/profile/Joao-Carlos-Bittencout/publication/417973725_Embedded_Language_Models_for_Question_and_Answer_in_Industrial_Equipment_Assistance/links/6b003b0a7aadf756d4bff245/Embedded-Language-Models-for-Question-and-Answer-in-Industrial-Equipment-Assistance.pdf)
+
+
+
+
 ### ✍🏾 Authors
 [Thommas K. S. Flores](https://github.com/thommaskevin), [Daniel G. Costa](https://github.com/daniel-gcosta) and [Ivanovitch Silva](https://github.com/ivanovitchm)
 
